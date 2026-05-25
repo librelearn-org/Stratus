@@ -1,15 +1,15 @@
-# hyperlearn
+# Stratus
 
-To install dependencies:
+Een TUI die learnlib gebruikt.
 
-```bash
-bun install
+download een lijst met de knop in librelearn en stop het in de root folder op de plek waar nu `list.json` is
+
+Start met leren
+```
+bun run start
 ```
 
-To run:
-
-```bash
-bun run src/index.ts
+Voor config maken
 ```
-
-This project was created using `bun init` in bun v1.3.14. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+bun run setup
+```
