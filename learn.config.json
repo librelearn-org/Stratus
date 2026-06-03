@@ -2,7 +2,7 @@
   "staAlternatieveAntwoordenToe": true,
   "multikeuzeWisselAlternatieveAntwoordenAf": true,
   "gebruikAlternatieveVragenAfwisselendWanneerBeschikbaar": true,
-  "fuckFransen": true,
+  "fuckFransen": false,
   "optioneleAntwoordDelen": true,
   "enkelWoordAlternatieveAntwoorden": true,
   "griekseLettersLatijnsKans": 50

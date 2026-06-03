@@ -264,6 +264,8 @@ async function confirmOverwriteIfNeeded(pathToFile: string) {
 
 async function main() {
     clearScreen();
+    // Ensure the `lijsten` folder exists in project root for storing lists
+    await mkdir(resolve(process.cwd(), 'lijsten'), { recursive: true });
     printCard([
         'HyperLearn config generator',
         '',
