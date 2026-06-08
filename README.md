@@ -2,7 +2,11 @@
 
 Een TUI die learnlib gebruikt.
 
-download een lijst met de knop in librelearn en stop het in de root folder op de plek waar nu `list.json` is
+stop een gedownloade lijst in de map `lists` en start de app.
+
+OF copy paste een lijst van studygo in een `.studygo` bestand in de map `lists` en start de app.
+
+Je kan kiezen.
 
 Start met leren
 ```
