@@ -1,3 +1,9 @@
+
+> [!CAUTION]
+> Stratus zal geen updates meer krijgen, verplaats je leren naar Librelearn.
+> Als je graag je eigen TUI wil raad ik je aan een te vibecoden met Learnlib als core.
+
+
 # Stratus
 
 Een TUI die learnlib gebruikt.
